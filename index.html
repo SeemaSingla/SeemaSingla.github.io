@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- HEAD: info for the browser and Google, not shown on the page -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- makes it mobile-friendly -->
+  <title>Seema Singla | Software Engineer, Dublin</title>
+  <meta name="claude:search" content="A personal portfolio website for a software engineer, with About, Skills, Experience, Projects and Contact sections. Clean light layout with an indigo accent, skill chips and job cards. Also known as a personal homepage or online CV.">
+  <meta name="description" content="Software Engineer in Dublin with 9+ years in C#, .NET, Azure and AWS.">
+  <link rel="stylesheet" href="style.css"> <!-- all the styling lives in style.css -->
+</head>
+<body>
+
+  <!-- NAV: the menu bar at the top. Each link jumps to a section by its id -->
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="#top">Seema Singla</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="wrap" id="top">
+
+    <!-- HERO: the first thing visitors see -->
+    <section class="hero" id="about">
+      <h1>Hi, I'm Seema.</h1>
+      <p class="title">Software Engineer · C# · .NET · Azure &amp; AWS · Dublin</p>
+      <p>I'm a software engineer with 9+ years across full-stack .NET development, cloud engineering and
+        L3 support. At Sage I build CRM features end to end, from an Outlook extension to vector-based
+        semantic search. I use AI tools like Claude Code daily to build and ship faster.</p>
+      <div class="buttons">
+        <a class="btn primary" href="https://www.linkedin.com/in/seemasingla" target="_blank">LinkedIn</a>
+      </div>
+    </section>
+
+    <!-- SKILLS: grouped as chips -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skill-group"><h3>Languages &amp; Frameworks</h3>
+        <div class="chips"><span>C#</span><span>ASP.NET MVC</span><span>Entity Framework</span><span>JavaScript</span><span>Python</span><span>Java (Spring Boot)</span><span>SQL</span><span>HTML/CSS</span></div></div>
+      <div class="skill-group"><h3>Cloud &amp; DevOps</h3>
+        <div class="chips"><span>Microsoft Azure</span><span>AWS</span><span>Azure DevOps CI/CD</span><span>GitHub</span><span>Tomcat</span><span>SOLR</span></div></div>
+      <div class="skill-group"><h3>AI-Assisted Development</h3>
+        <div class="chips"><span>Claude Code</span><span>ChatGPT Codex</span><span>OpenAI API</span><span>Embeddings</span><span>LangChain</span><span>Prompt Engineering</span></div></div>
+      <div class="skill-group"><h3>Practices</h3>
+        <div class="chips"><span>REST APIs</span><span>SQL Server tuning</span><span>Agile/Scrum</span><span>Root-cause analysis</span><span>Code review</span><span>Mentoring</span></div></div>
+    </section>
+
+    <!-- EXPERIENCE: one card per job -->
+    <section id="experience">
+      <h2>Experience</h2>
+      <article class="job">
+        <header><strong>Software Engineer · Sage, Dublin</strong><span class="when">May 2026 – Present</span></header>
+        <ul>
+          <li>Built the QuickCal Outlook extension from scratch, owning it end to end.</li>
+          <li>Integrating the Sage Semantic Engine into Sage CRM (vector-based semantic search).</li>
+          <li>Technical lead on the Java 8 → 11 migration and FOP, SOLR and Tomcat upgrades.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <header><strong>Senior L3 Support Engineer · Sage, Dublin</strong><span class="when">Jun 2022 – May 2026</span></header>
+        <ul>
+          <li>Cut the open case backlog by 20% (1,000 → 800) in 3 months with root-cause code fixes.</li>
+          <li>Led Agile ceremonies, hired and mentored engineers, and wrote the team's knowledge base.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <header><strong>Software Engineer · Buck (A Gallagher Company), India</strong><span class="when">Aug 2019 – May 2022</span></header>
+        <ul>
+          <li>Built an Email Manager UI, a newsfeed alert app and role-based access for a pensions data vault.</li>
+          <li>Star Performer 2020 &amp; 2021; Above and Beyond Award 2019.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <header><strong>Software Engineer · Vserv Business Solutions, India</strong><span class="when">Jul 2017 – Aug 2019</span></header>
+        <ul><li>Developed a background-screening and compliance platform in C#/.NET and SQL Server.</li></ul>
+      </article>
+      <p><strong>Education:</strong> B.E. Computer Science &amp; Engineering, SLIET Longowal (2017)<br>
+         <strong>Certifications:</strong> Azure Fundamentals (AZ-900), AWS Cloud Practitioner (CLF-C02)</p>
+    </section>
+
+    <!-- PROJECTS: add a new <article class="card"> for each project -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">Live</span>
+          <h3>This website</h3>
+          <p>Hand-written HTML and CSS, hosted free on GitHub Pages.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>The best way to reach me is on <a href="https://www.linkedin.com/in/seemasingla" target="_blank">LinkedIn</a>.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Seema Singla · Built with HTML &amp; CSS</footer>
+</body>
+</html>
